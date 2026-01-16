@@ -1,0 +1,249 @@
+/* ===== RESET CƠ BẢN ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* ===== TOP BAR ===== */
+.top-bar {
+  background: #0bbcd6;
+  padding: 8px 0;
+}
+
+.top-bar-right a {
+  color: #fff;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+.top-bar-right a:hover {
+  opacity: 0.8;
+}
+
+/* Search box */
+.search-box {
+  position: relative;
+}
+
+.search-box input {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.6);
+  border-radius: 20px;
+  padding: 4px 12px 4px 32px;
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+}
+
+.search-box input::placeholder {
+  color: rgba(255,255,255,0.8);
+}
+
+.search-box i {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #fff;
+  font-size: 14px;
+}
+
+/* ===== HEADER / MENU ===== */
+.main-header {
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+header .nav-link {
+  color: #000 !important;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  position: relative;
+  padding: 6px 2px;
+  transition: color 0.3s ease;
+}
+
+header .nav-link:hover,
+header .nav-link.active {
+  color: #0bbcd6 !important;
+}
+
+/* Gạch chân hover */
+header .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background: #0bbcd6;
+  transition: width 0.3s ease;
+}
+
+header .nav-link:hover::after,
+header .nav-link.active::after {
+  width: 100%;
+}
+
+/* ===== PAGE BANNER ===== */
+.page-banner {
+  background: #0bbcd6;
+  padding: 30px 0;
+}
+
+.page-title {
+  color: #fff;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.breadcrumb-custom {
+  font-size: 14px;
+  color: rgba(255,255,255,0.85);
+}
+
+.breadcrumb-custom span {
+  font-weight: 600;
+  color: #fff;
+}
+
+/* ===== CARD KHÓA HỌC ===== */
+.article-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  height: 100%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.article-card img {
+  border-radius: 8px;
+}
+
+.article-title {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* Footer card */
+.article-footer {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+  font-size: 14px;
+  background: #eee;
+  
+}
+
+.article-footer .xem-chitiet {
+  color: #000;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.article-footer .xem-chitiet:hover {
+  text-decoration: underline;
+}
+
+.article-footer .hoc-phan {
+  color:#000;
+  font-weight: 500;
+}
+
+/* ===== BUTTON ===== */
+.btn-gold {
+  background-color: #0bbcd6;
+  color: #fff;
+  font-weight: 600;
+  padding: 12px 26px;
+  text-decoration: none;
+  display: inline-block;
+  transition: background 0.3s ease;
+}
+
+.btn-gold:hover {
+  background-color: #09a5bc;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: #fff;
+  border-top: 1px solid #e5e5e5;
+  margin-top: 50px;
+}
+
+.footer h6 {
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.footer a {
+  color: #555;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: #0bbcd6;
+}
+
+.footer i {
+  font-size: 18px;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 991px) {
+  header .nav-link::after {
+    display: none;
+  }
+}
+/* ===== SECTION TITLE ===== */
+.section-title {
+  text-align: left;          /* bỏ canh giữa */
+  margin: 60px 0 40px 0;
+  padding-left: 15px;        /* lùi nhẹ giống container */
+}
+
+
+.section-title h2 {
+  color: #0bbcd6;
+  font-weight: 700;
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+/* Chung cho từng cụm chữ */
+.title-line-text {
+  display: inline-block;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+/* Gạch chân */
+.title-line-text::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  background-color: #0bbcd6;
+}
+
+/* Gạch ngắn */
+.title-line-text.short::after {
+  width: 80%;
+}
+
+/* Gạch dài */
+.title-line-text.long::after {
+  width: 100%;
+}
